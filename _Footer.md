@@ -1,0 +1,8 @@
+[踩坑与FAQ.md](https://github.com/user-attachments/files/33151014/FAQ.md)
+[对话模板与特殊token.md](https://github.com/user-attachments/files/33151015/token.md)
+[构建与运行.md](https://github.com/user-attachments/files/33151016/default.md)
+[命令行参考.md](https://github.com/user-attachments/files/33151017/default.md)
+[模型与转换.md](https://github.com/user-attachments/files/33151018/default.md)
+[推理引擎.md](https://github.com/user-attachments/files/33151019/default.md)
+[性能实测.md](https://github.com/user-attachments/files/33151020/default.md)
+[自测与验证.md](https://github.com/user-attachments/files/33151022/default.md)
